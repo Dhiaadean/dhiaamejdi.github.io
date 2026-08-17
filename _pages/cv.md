@@ -9,98 +9,61 @@ redirect_from:
 
 {% include base_path %}
 
-# Dhiaa Mejdi
-
-**Email:** dhiaamejdide@gmail.com  
-**LinkedIn:** [LinkedIn](#) | **GitHub:** [GitHub](#) | **Google Scholar:** [Google Scholar](#) | **ResearchGate:** [ResearchGate](#)
 <div class="cv-download-links">
-  <a href="{{ base_path }}/files/Academic_resume.pdf" class="btn btn--primary">Download CV as PDF</a>
+  <a href="{{ base_path }}/files/Dhiaa_Mejdi_Resume.pdf" class="btn btn--primary">Download CV (PDF)</a>
 </div>
 
-## Research Interests
-Advancing the automation, interpretability, and scalability of data engineering pipelines using large language models (LLMs). Focus on LLM-generated ETL workflows, MLOps, cloud-based pipelines, and real-world applications.
+**Email:** dhiaamejdide@gmail.com · [Google Scholar](https://scholar.google.com/citations?user=ohZiy5oAAAAJ&hl=en) · [GitHub](https://github.com/dhiaamejdi) · [ResearchGate](https://www.researchgate.net/profile/Dhiaa-Mejdi) · [LinkedIn](https://www.linkedin.com/in/Dhiaa-Mejdi)
+
+## Research interests
+Semantically persistent data systems: schema evolution as a queryable dimension of the database kernel; version-aware, provenance-carrying data models; the entity-relationship abstraction as a semantic anchor across schema versions; and LLMs as semantic reasoners over that substrate. Related: deterministic evaluation of LLM-for-Data systems, local/quantized inference under governance constraints. See the [research statement](/research/).
 
 ## Education
-* **Exchange Student, Computer Science and Engineering**  
-  Hochschule Offenburg, Germany (DAAD KOSPIE Scholarship, 4.0 GPA)  
-  01/2023 – 06/2023  
+* **Exchange student, Computer Science and Engineering** — Hochschule Offenburg, Germany (01/2023 – 08/2023). DAAD KOSPIE scholar; 4.0 GPA.
+* **Master's-equivalent Engineering degree, Computer Science & Applied Mathematics** — National Engineering School of Sfax (ENIS), Tunisia (09/2020 – 06/2023). Advisor: Prof. Adel M. Alimi. 4.0 GPA (Master's phase), 3.57 cumulative.
+* **Preparatory classes for Engineering Studies (Mathematics & Physics)** — Faculty of Sciences of Sfax (09/2018 – 07/2020). First in class (year 1); top 30% nationally in the entrance exam.
 
-* **Master’s Equivalent in Engineering, Computer Science & Applied Mathematics**  
-  National Engineering School of Sfax, Tunisia (4.0 GPA Masters, 3.5 GPA Cumulative)  
-  06/2023  
+## Publications & manuscripts
+* D. Mejdi. **LoDE-Bench: A Lightweight, Deterministic Benchmark for Core Data Engineering Tasks on Commodity Hardware.** Submitted to CIDR 2027. Open-source, Zenodo DOI 10.5281/zenodo.21470709.
+* D. Mejdi*, P. Patil* (IISc Bangalore), S. Rodriguez (Microsoft), A. Agarkar. **Closing the Loop: An Evaluate-Diagnose-Remediate Framework for LLM-Powered Data Engineering Tasks.** Submitted to ACM SIGMOD 2027.
+* P. Patil*, D. Mejdi*, H. Deshpande*, S. Padmawar*, A. Agarkar*. **HELIOS: An Intelligent Orchestration Framework for Hallucination Detection in Large Language Models.** Under review, Expert Systems with Applications, 2026.
+* D. Mejdi, A. M. Alimi. **LLM-in-the-Loop Feedback-Driven ETL: Toward Trustworthy Data Pipelines.** Submitted to NewInML Workshop @ NeurIPS 2026 (OpenReview).
+* J. Ktari, H. Choura, T. Frikha, M. Baklouti, D. Mejdi, et al. **STM32 Miner: A Lightweight Blockchain Mining System.** IEEE DTTIS 2023. DOI 10.1109/DTTIS59576.2023.10348311.
+* D. Mejdi*, I. Selmi*, O. Mejri*, A. M. Alimi. **Social User Profiling for Personalized Advertisement Recommendation: A Multi-Modal Deep Learning Approach.** Zenodo, 2022. DOI 10.5281/zenodo.17183893.
+* D. Mejdi, A. M. Alimi, P. Selle. **Integration of a Deep Neural Network for Product Identification and Spectra Dimensional Reduction (UV to VIS).** Master's thesis monograph (80 pp.), ENIS Library, 2023.
 
-* **B.S. in Mathematics and Physics**  
-  Faculty of Sciences of Sfax, Tunisia  
-  Ranked first in class in 1st year, passed national engineering entrance exam in top 30%  
-  07/2020  
+(\* equal contribution)
 
-## Work Experience
-* **Data Engineer** – ERGO GROUP AG, Düsseldorf, Germany  
-  09/2023 – Present  
-  - Designed scalable big data pipelines, automated ETL workflows using Spark/PySpark  
-  - Integrated AI Factory architecture on AWS; RESTful model serving via FastAPI  
+## Research experience
+* **Independent research network** (2025 – present) — self-assembled through cold outreach; ongoing collaborations with researchers at Microsoft, Carnegie Mellon University, IISc Bangalore, KTH Royal Institute of Technology, Worcester Polytechnic Institute, and the University of Johannesburg. Four manuscripts under review; one open-source benchmark.
+* **Deep Learning Research Intern**, Hahn-Schickard Gesellschaft für Angewandte Forschung e.V., Villingen-Schwenningen, Germany (03/2023 – 08/2023). DAAD KOSPIE scholar. DNN for product identification and UV→VIS spectral reduction in an Industry 4.0 line; full lifecycle from data collection to deployment recommendations; thesis with High Honours and Jury Distinction.
+* **Research Assistant**, Data Engineering and Semantics Research Unit, ENIS (09/2022 – 01/2023). Advisor Prof. Tarak Frikha. Co-architected STM32 Miner (Rust, ARM Cortex-M4); IEEE DTTIS 2023.
+* **MLOps Research Intern**, Udini / DeepSmile Lab, Aix-en-Provence, France (06/2022 – 09/2022). Quantization and model compilation (ONNX, TensorRT); AWS deployment workflows; CI/CD.
+* **Student Research Assistant**, ENIS (09/2021 – 05/2022). Advisor Prof. Adel M. Alimi. Multi-modal social user profiling; TunBERT fine-tuning; ranked first in cohort.
 
-* **Deep Learning Research Intern** – Hahn-Schickard, Germany  
-  03/2023 – 08/2023  
-  - Developed deep neural networks for product identification in Industry 4.0  
-  - Applied MLP, XGBoost, feature importance analysis; defended thesis with distinction  
+## Professional experience
+* **Senior Data Engineer**, ERGO Group AG, Düsseldorf, Germany (09/2023 – present). Batch and streaming pipelines for health-insurance data into AWS S3 data lakes; Spark ETL automation reducing data-preparation time from one month to one day; AI Factory architecture on AWS; SageMaker training/deployment/endpoint management; MLOps CI/CD (versioning, monitoring, retraining).
+* **DevOps Engineer & Atlassian Consultant**, OliveSoft, Paris, France (09/2022 – 01/2023). Jira/Confluence for Céline and the LVMH Group; partner workshops.
+* **Machine Learning Intern & Technology Unit Leader**, Rouge International, Hong Kong (04/2022 – 07/2022). Led the technology unit; built "FUTURE engine", an AI-powered ESG-analytics search engine.
 
-* **MLOps Research Intern** – Udini (DeepSmile Lab)  
-  06/2022 – 09/2022  
-  - Implemented deployment workflows for deep learning models on AWS  
+## Awards & honors
+* DAAD KOSPIE Scholarship, German Academic Exchange Service (2022) — academic excellence and research potential; ~5% acceptance rate.
+* IEEE Regional Exemplary Student Branch Award (2023) — as Chair, IEEE ENIS Student Branch.
+* Best Chapter Award (IAS), IEEE TSYP Congress (2021).
+* Best Tasks Ambassador, IEEEXtreme 15.0 (2021).
+* 2nd place, Regional Technical Robotics Challenge, ENIS (2022).
+* 5th place, National Microsoft Tech Club Technical Challenge (2021).
+* Best Delegate, Tunisian International Model United Nations (2019).
 
-* **DevOps Engineer** – OliveSoft, Paris, France  
-  09/2022 – 01/2023  
-  - Managed JIRA/Confluence, educated partners, maintained company website  
+## Teaching & mentorship
+* **Guest Lecturer & Peer Instructor**, ENIS (2020 – 2022) — Quality management, Huawei Atlas AI platform, cybersecurity, .NET architecture, web/application servers, PIC microcontrollers.
+* **Workshop Facilitator**, IEEE ENIS Student Branch (2021 – 2024) — MLOps best practices, C++ & OOP, competitive programming.
+* **STEM Outreach**, IEEE ENIS Summer Camp (2022) — chaired the camp; data-science and cybersecurity workshops for high-school students.
+* **Workshop Chair**, PyCon DE & PyData Darmstadt (2025).
 
-* **Machine Learning Intern & Technology Unit Leader** – Rouge International, Hong Kong  
-  04/2022 – 07/2022  
-  - Built AI-powered search engine for ESG analytics  
-
-* **Research Student Assistant** – ENIS, Tunisia  
-  09/2021 – 05/2022  
-  - Social user profiling for ad recommendation; web scraping and ML pipeline implementation  
-
-## Publications
-<ul>
-  <li>STM32 miner: A lightweight blockchain mining system – Jalel Ktari et al., 2023 IEEE DTTIS</li>
-  <li>Integration of a Deep Neural Network for Product Identification and Spectra Dimensional Reduction (UV to VIS) – Dhiaa Mejdi et al., ENIS</li>
-  <li>LLM-in-the-Loop Feedback-Driven ETL: A Modular Architecture for Trustworthy, Self-Adaptive Data Pipelines – Manuscript in Preparation (VLDB 2026)</li>
-  <li>Prompt Engineering for Data Engineering Tasks: Techniques, Applications, and Comparative Analysis – Manuscript in Preparation (NeurIPS 2025 Workshop)</li>
-  <li>Social User Profiling for Personalized Advertisement Recommendation: A Multi-Modal Deep Learning Approach – Manuscript under review</li>
-</ul>
-
-## Teaching & Mentoring
-* **Guest Lecturer & Peer Instructor** – National Engineering School of Sfax, Tunisia (2020–2022)  
-  Topics: Microsoft Quality Management, Huawei AI, Cybersecurity, .NET Architecture, Web Development, Microcontrollers  
-
-* **Workshop Facilitator** – IEEE ENIS, Tunisia (2021–2024)  
-  Workshops: MLOps, C++ & OOP, Competitive Programming, Video Editing  
-
-* **STEM Outreach & Youth Mentorship** – IEEE ENIS Summer Camp, Tunisia (06/2022 – 09/2022)  
-  Developed and delivered workshops on Space & Cybersecurity for teenagers  
+## Leadership
+* **Chairman**, IEEE ENIS Student Branch (2021 – 2023) — founded Tunisia's first IEEE Solid-State Circuits Chapter and the world's only IEEE Big Data student unit; managed 10 sub-clubs.
+* **Organizer & moderator**, Pitch Yourself For A Career 6.0 & 7.0 · **Media Manager**, Microsoft Technologies Club (2020 – 2021).
 
 ## Skills
-**Programming:** Python, C, C++, Java  
-**MLOps/CI/CD:** SageMaker Pipelines, GitLab CI/CD, GitHub Actions, Jenkins, DataDog  
-**Big Data & ETL:** Spark, PySpark, Kafka, AWS EMR/S3/Glue, Data Lakes, Batch/Streaming pipelines  
-**ML/DL:** CNN, RNN, LSTM, Linear/Logistic Regression, Naive Bayes, TensorFlow, PyTorch, Scikit-learn  
-**Web & APIs:** FastAPI, REST, HTML/CSS/JS, React.js, PHP  
-**Cloud & Containerization:** AWS, Azure, Docker, Kubernetes  
-**Generative AI & LLM Tooling:** LangChain, RAG, OpenAI API, Hugging Face Transformers  
-
-## Service & Leadership
-* Chair – IEEE ENIS Student Branch & Industry Application Society  
-* Workshop Chair – PyCon DE & PyData 2025  
-* Organizer & Moderator – Pitch Yourself for a Career 6.0 & 7.0  
-* Vice President – Angel Club Sfax Japanese & Asian Culture Club  
-* Media Manager – Microsoft Tech Club  
-* Radio Panorama – Tech Podcast Moderator  
-
-## Awards
-* DAAD KOSPIE Scholarship, Germany  
-* Best Chapter IAS Award, IEEE TSYP Congress  
-* IEEE Regional Exemplary Student Branch Award  
-* Second Place – Regional Technical Robotics Challenge, ENIS  
-* Best Delegate – Tunisian International MUN  
-* 5th Place Technical Challenge – National Microsoft Tech Club
+Python, Rust, C/C++, Java, SQL · Spark/PySpark, Kafka, AWS (EMR, Glue, S3, SageMaker, Lambda), Databricks, data-lake architecture · PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, LangChain, RAG · Docker, Kubernetes, GitLab/GitHub CI, Jenkins · PostgreSQL, MySQL, FastAPI.

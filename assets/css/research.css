@@ -1,0 +1,206 @@
+/* ---------------------------------------------------------------------------
+   Research-site components for dhiaamejdi.github.io
+   Palette: ink #1F2A37 · slate accent #2F5D7A · provenance amber #B7791F
+   The one signature: a thin "schema-boundary" double rule under the thesis
+   block, echoing a version-3 / version-7 table split.
+   --------------------------------------------------------------------------- */
+:root {
+  --r-ink: #1F2A37;
+  --r-accent: #2F5D7A;
+  --r-accent-soft: #E7EEF3;
+  --r-amber: #B7791F;
+  --r-amber-soft: #FBF3E3;
+  --r-green: #2F7A4A;
+  --r-green-soft: #E6F2EA;
+  --r-rule: #D7DEE4;
+}
+
+/* Thesis block ------------------------------------------------------------ */
+.thesis {
+  margin: 0 0 2em;
+  padding: 0 0 1.4em;
+  border-bottom: 3px double var(--r-accent);
+}
+.thesis__eyebrow {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 0.72em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--r-accent);
+  margin: 0 0 0.6em;
+}
+.thesis__lead {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.22em;
+  line-height: 1.55;
+  color: var(--r-ink);
+  margin: 0 0 0.9em;
+}
+.thesis__lead em { font-style: italic; }
+.thesis__questions {
+  font-size: 0.95em;
+  line-height: 1.6;
+  color: var(--r-ink);
+  margin: 0 0 1.1em;
+}
+.thesis__questions span {
+  display: inline-block;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.78em;
+  font-weight: 700;
+  color: var(--r-accent);
+  background: var(--r-accent-soft);
+  border-radius: 3px;
+  padding: 0.05em 0.45em;
+  margin: 0 0.4em 0 0;
+}
+.thesis__questions span + span, .thesis__questions span:nth-of-type(2) { margin-left: 0.6em; }
+.thesis__links { margin: 0; }
+.thesis__links .btn { margin: 0 0.4em 0.4em 0; font-size: 0.8em; }
+.thesis__links .btn--primary { background-color: var(--r-accent); border-color: var(--r-accent); }
+.thesis__links .btn--primary:hover { background-color: #234860; }
+.thesis__links .btn--inverse { color: var(--r-accent); border-color: var(--r-accent); background: transparent; }
+.thesis__links .btn--inverse:hover { background: var(--r-accent-soft); }
+
+/* Research pillars --------------------------------------------------------- */
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1em 1.6em;
+  margin: 1.2em 0 1.4em;
+}
+.pillar {
+  border-left: 3px solid var(--r-accent);
+  padding: 0.15em 0 0.15em 0.9em;
+}
+.pillar h3 {
+  font-size: 0.98em;
+  margin: 0 0 0.35em;
+  line-height: 1.3;
+  color: var(--r-ink);
+}
+.pillar p {
+  font-size: 0.86em;
+  line-height: 1.55;
+  margin: 0;
+  color: #3F4A55;
+}
+@media (max-width: 700px) { .pillars { grid-template-columns: 1fr; } }
+
+/* Timeline (research experience) ------------------------------------------ */
+.timeline { margin: 1em 0 1.4em; border-left: 1px solid var(--r-rule); padding-left: 1.2em; }
+.tl-item { position: relative; margin: 0 0 1.15em; font-size: 0.9em; line-height: 1.55; }
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: -1.2em; top: 0.55em;
+  width: 9px; height: 9px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--r-accent);
+}
+.tl-date {
+  display: block;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.78em;
+  color: var(--r-accent);
+  letter-spacing: 0.02em;
+  margin-bottom: 0.15em;
+}
+
+/* Artifact cards ----------------------------------------------------------- */
+.artifacts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8em;
+  margin: 1em 0 0.6em;
+}
+.artifact {
+  display: block;
+  padding: 0.8em 0.95em;
+  border: 1px solid var(--r-rule);
+  border-radius: 6px;
+  text-decoration: none !important;
+  color: var(--r-ink) !important;
+  background: #fff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.artifact:hover, .artifact:focus { border-color: var(--r-accent); box-shadow: 0 2px 8px rgba(47,93,122,0.12); outline: none; }
+.artifact strong { display: block; font-size: 0.95em; margin: 0.15em 0 0.2em; }
+.artifact > span:last-child { display: block; font-size: 0.78em; color: #5B6772; line-height: 1.45; }
+.artifact__kind {
+  display: inline-block;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.68em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--r-amber);
+  background: var(--r-amber-soft);
+  border-radius: 3px;
+  padding: 0.1em 0.5em;
+}
+@media (max-width: 700px) { .artifacts { grid-template-columns: 1fr; } }
+
+.artifact-cards { margin: 1em 0; }
+.artifact-card {
+  border: 1px solid var(--r-rule);
+  border-radius: 6px;
+  padding: 1em 1.1em;
+  margin: 0 0 1em;
+  background: #fff;
+}
+.artifact-card h3 { margin: 0.35em 0 0.4em; font-size: 1.05em; }
+.artifact-card p { font-size: 0.9em; line-height: 1.55; margin: 0 0 0.5em; }
+.artifact-links { font-size: 0.86em !important; margin: 0 !important; }
+
+/* Status chips ------------------------------------------------------------- */
+.pub-status {
+  display: inline-block;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.68em;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 0.12em 0.5em;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.pub-status--review { color: var(--r-amber); background: var(--r-amber-soft); }
+.pub-status--published { color: var(--r-green); background: var(--r-green-soft); }
+.pub-meta { font-size: 0.9em; }
+
+.pub-list { list-style: none; padding-left: 0; margin: 0.8em 0 0; }
+.pub-list li { margin: 0 0 0.85em; font-size: 0.92em; line-height: 1.5; padding-left: 0.9em; border-left: 2px solid var(--r-rule); }
+.pub-list__venue { font-size: 0.86em; color: #5B6772; }
+
+/* Honors, awards, misc ----------------------------------------------------- */
+.honors { font-size: 0.92em; line-height: 1.55; }
+.honors li { margin-bottom: 0.5em; }
+.award { margin: 0 0 1.6em; padding-bottom: 1.2em; border-bottom: 1px solid var(--r-rule); }
+.award h3 { margin: 0.4em 0 0.2em; font-size: 1.05em; }
+.award__meta { font-size: 0.82em; color: #5B6772; margin: 0 0 0.5em; }
+.award__img { max-width: 100%; width: 520px; border: 1px solid var(--r-rule); border-radius: 4px; }
+.research-lede {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.1em;
+  line-height: 1.55;
+  color: var(--r-ink);
+  border-left: 3px solid var(--r-accent);
+  padding-left: 0.9em;
+  margin: 0.4em 0 1.4em;
+}
+.research-foot { font-size: 0.85em; color: #5B6772; border-top: 1px solid var(--r-rule); padding-top: 0.8em; margin-top: 2em; }
+
+/* Section rhythm on the home page */
+.page__content h2 { margin-top: 1.9em; }
+
+@media (prefers-reduced-motion: reduce) { .artifact { transition: none; } }
+
+/* Collaborator strip */
+.collab { font-size: 0.86em; line-height: 1.6; color: #3F4A55; border-top: 1px solid var(--r-rule); border-bottom: 1px solid var(--r-rule); padding: 0.6em 0; margin: 1.6em 0 0.4em; }
+.collab__label { display: inline-block; font-family: Consolas, Monaco, monospace; font-size: 0.78em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--r-accent); margin-right: 0.6em; }
+
+/* Adjacent interests */
+.adjacent { font-size: 0.88em; line-height: 1.6; color: #3F4A55; background: var(--r-accent-soft); border-radius: 6px; padding: 0.7em 0.9em; margin: 0.4em 0 1.2em; }
+.adjacent__label { display: inline-block; font-family: Consolas, Monaco, monospace; font-size: 0.78em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--r-accent); margin-right: 0.5em; }
