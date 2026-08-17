@@ -16,7 +16,10 @@ redirect_from:
 
 I am a Senior Data Engineer and Data Systems Researcher at **ERGO Group AG** (Düsseldorf) and an independent researcher working where database systems meet LLM-for-Data. The problem I study is one I meet in production: pipelines moving tens of terabytes a month across more than a dozen databases that change shape hundreds of times a year, with no principled way to ask what a table meant at an earlier revision. My interest is not "intelligent data systems" in the sense of attaching an LLM to a query engine; it is making the *semantics* of data persist through evolution, so that both queries and models have something stable to stand on.
 
-I hold a Master's-equivalent engineering degree in Computer Science & Applied Mathematics from the National Engineering School of Sfax (ENIS; 4.0 GPA in the Master's phase; advisor Prof. Adel M. Alimi), and conducted my thesis research at the Hahn-Schickard Research Institute in Germany as a **DAAD KOSPIE scholar** — a research-excellence award with a ~5% acceptance rate.
+I hold a Master's of science and engineering degree in Computer Science & Applied Mathematics from the National Engineering School of Sfax (ENIS; 4.0 GPA in the Master's phase; advisor Prof. Adel M. Alimi), and conducted my thesis research at Hochshule Offenburg within the Hahn-Schickard Research Institute in Germany as a **DAAD KOSPIE scholar** — a research-excellence award with a ~5% acceptance rate.
+
+Outside the kernel I read fantasy, lose chess games with dignity, and occasionally host or sing for a hall of a few thousand engineers — more in [Beyond the terminal](#beyond-the-terminal) and [On stage](#on-stage). If you work on data systems, cloud data management architectures, LLM-for-Data, or evaluation and want to compare notes or collaborate, [write to me](mailto:dhiaamejdide@gmail.com).
+
 
 ## Research direction: four connected pillars
 
@@ -73,3 +76,51 @@ Earlier: DevOps engineer &amp; Atlassian consultant for Céline and the LVMH Gro
   <li><a href="{{ pub.url | relative_url }}">{{ pub.title }}</a> <span class="pub-status pub-status--{{ pub.status_kind | default: 'review' }}">{{ pub.status }}</span><br><span class="pub-list__venue">{{ pub.venue }}</span></li>
 {% endfor %}
 </ul>
+
+<!-- ============================================================
+     ON STAGE — replaces the previous version. Paste right after the
+     "Beyond the terminal" section (after "my inbox is open").
+     Keep a blank line before <div class="stage"> and after </div>.
+     ============================================================ -->
+
+<!-- ============================================================
+     PERSONALITY SECTION — paste at the END of _pages/about.md
+     (after the Publications list), or after the "Research
+     direction" section if you prefer it higher.
+     ============================================================ -->
+
+## Beyond the terminal
+
+<div class="now">
+<div class="now__item"><span class="now__label">Reading now</span><strong>The Will of the Many</strong> — James Islington. Fantasy and sci-fi are my default; recommendations welcome.</div>
+<div class="now__item"><span class="now__label">Learning now</span><strong>Spanish</strong> — my sixth language after English, French, Arabic, German, and a beginner's Korean.</div>
+<div class="now__item"><span class="now__label">Chess.com</span><strong>1000+ rapid</strong> — send a challenge; I will lose gracefully to anyone who studies openings.</div>
+<div class="now__item"><span class="now__label">Last watched</span><strong>Spider-Man: Brand New Day</strong> — lifelong Marvel fan; movies and TV are how I switch my brain off.</div>
+</div>
+
+Off the clock I play basketball, chess, and video games — three hobbies that share one appeal: a system with clear rules and endless depth. Then there are the stories: I read fantasy and sci-fi, watch far too many films and series, and have followed the Marvel universe since before it was a cinematic one. Reading is the constant; I grew up between English, Arabic, and French, added German for my thesis year in the Black Forest, and Korean because i learned it to sing on stage, and now think about language the way I think about schemas — the structure carries more meaning than the tokens do.
+
+I have also spent a lot of time building communities: chairing an IEEE student branch, running a campus tech podcast, moderating PyCon DE workshops, and playing music (two years at the Public Institute of Music). If you are a professor, collaborator, or fellow reader who wants to talk about databases, fantasy epics, or why I keep losing to the London System, [my inbox is open](mailto:dhiaamejdide@gmail.com).
+
+
+<!-- ============================================================
+     ON STAGE — paste right after the "Beyond the terminal" section
+     (after the "my inbox is open" paragraph). Copy the images/stage/
+     folder into your repo's images/ directory first.
+     ============================================================ -->
+
+
+### On stage
+
+I am also a moderator and event host. Over the last few years I have presented and moderated three editions of the IEEE Tunisian Students & Young Professionals Congress (TSYP) — Tunisia's largest engineering gathering, with audiences from two thousand to ten thousand — and chaired the IEEE ENIS student branch from the stage. Occasionally the microphone is for singing rather than speaking. Talking to a hall of engineers taught me the same thing writing papers did: if the structure is clear, the room follows.
+
+<div class="stage">
+<div class="stage__item stage__item--wide"><img src="/images/stage/crowd-tsyp13.jpg" alt="Dhiaa Mejdi hosting the TSYP 13 congress in front of a packed hall" loading="lazy"><span class="stage__cap">Hosting IEEE TSYP 13 — the largest congress edition to date.</span></div>
+<div class="stage__item stage__item--wide"><img src="/images/stage/crowd-tsyp12.jpg" alt="The TSYP 12 congress hall during the opening" loading="lazy"><span class="stage__cap">IEEE TSYP 12 — opening session, standing room only.</span></div>
+<div class="stage__item"><img src="/images/stage/moderator-tsyp13-poster.jpg" alt="Dhiaa Mejdi — Moderator, TSYP 13" loading="lazy"><span class="stage__cap">Moderator, IEEE TSYP 12.</span></div>
+<div class="stage__item"><img src="/images/stage/singing-tsyp13.jpg" alt="Dhiaa Mejdi singing on stage at TSYP 13" loading="lazy"><span class="stage__cap">Moderator, IEEE TSYP 13.</span></div>
+<div class="stage__item"><img src="/images/stage/moderator-tsyp12.jpg" alt="Thanks to our moderator Dhiaa Mejdi — TSYP 12" loading="lazy"><span class="stage__cap">Moderator, IEEE TSYP 9.</span></div>
+<div class="stage__item"><img src="/images/stage/singing-tsypx (2).jpg" alt="Dhiaa Mejdi presenting at the 9th IEEE TSYP congress, Hammamet 2021" loading="lazy"><span class="stage__cap">Performing at TSYP X.</span></div>
+<div class="stage__item"><img src="/images/stage/chairman-ieee-enis.jpg" alt="Dhiaa Mejdi on stage as Chairman of the IEEE ENIS Student Branch" loading="lazy"><span class="stage__cap">Opening the year as IEEE ENIS Student Branch Chairman.</span></div>
+<div class="stage__item"><img src="/images/stage/singing-tsypx.jpg" alt="Dhiaa Mejdi performing at TSYP X" loading="lazy"><span class="stage__cap">Performing at TSYP 13.</span></div>
+</div>

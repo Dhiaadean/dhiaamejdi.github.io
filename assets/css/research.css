@@ -206,6 +206,73 @@
 .adjacent__label { display: inline-block; font-family: Consolas, Monaco, monospace; font-size: 0.78em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--r-accent); margin-right: 0.5em; }
 
 /* ---------------------------------------------------------------------------
+   Personality section — append to assets/css/research.css
+   --------------------------------------------------------------------------- */
+.now {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8em;
+  margin: 1em 0 1.2em;
+}
+.now__item {
+  border: 1px solid var(--r-rule);
+  border-radius: 6px;
+  padding: 0.75em 0.9em;
+  font-size: 0.86em;
+  line-height: 1.5;
+  background: #fff;
+}
+.now__item strong { display: block; font-size: 1.05em; margin: 0.15em 0 0.2em; }
+.now__label {
+  display: inline-block;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.72em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--r-accent);
+}
+@media (max-width: 700px) { .now { grid-template-columns: 1fr; } }
+html[data-theme="dark"] .now__item { background: #252B32; color: #B7C0C9; }
+html[data-theme="dark"] .now__item strong { color: var(--r-ink); }
+
+/* ---------------------------------------------------------------------------
+   On stage — photo grid. Append to assets/css/research.css
+   --------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------
+   On stage — photo grid (REPLACES the previous .stage block)
+   --------------------------------------------------------------------------- */
+.page__content .stage {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7em 0.6em;
+  margin: 1em 0 1.6em;
+}
+.page__content .stage__item { margin: 0; display: block; }
+.page__content .stage__item--wide { grid-column: span 3; }
+.page__content .stage__item img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--r-rule);
+  display: block;
+  margin: 0;
+}
+.page__content .stage__item--wide img { aspect-ratio: 21 / 9; }
+.page__content .stage__cap {
+  display: block;
+  font-size: 0.74em;
+  color: #5B6772;
+  margin-top: 0.35em;
+  line-height: 1.4;
+}
+@media (max-width: 700px) {
+  .page__content .stage { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page__content .stage__item--wide { grid-column: span 2; }
+}
+html[data-theme="dark"] .page__content .stage__cap { color: #B7C0C9; }
+
+/* ---------------------------------------------------------------------------
    Dark mode (theme toggles html[data-theme="dark"])
    --------------------------------------------------------------------------- */
 html[data-theme="dark"] {
@@ -238,3 +305,4 @@ html[data-theme="dark"] .tl-item::before { background: #252B32; }
 html[data-theme="dark"] .thesis__links .btn--primary { background-color: var(--r-accent); border-color: var(--r-accent); color: #16202A; }
 html[data-theme="dark"] .thesis__links .btn--primary:hover { background-color: #A9CBE0; }
 html[data-theme="dark"] .thesis__links .btn--inverse { color: var(--r-accent); border-color: var(--r-accent); }
+
