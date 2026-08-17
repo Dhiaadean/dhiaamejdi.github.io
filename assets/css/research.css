@@ -204,3 +204,37 @@
 /* Adjacent interests */
 .adjacent { font-size: 0.88em; line-height: 1.6; color: #3F4A55; background: var(--r-accent-soft); border-radius: 6px; padding: 0.7em 0.9em; margin: 0.4em 0 1.2em; }
 .adjacent__label { display: inline-block; font-family: Consolas, Monaco, monospace; font-size: 0.78em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--r-accent); margin-right: 0.5em; }
+
+/* ---------------------------------------------------------------------------
+   Dark mode (theme toggles html[data-theme="dark"])
+   --------------------------------------------------------------------------- */
+html[data-theme="dark"] {
+  --r-ink: #E6EAEE;
+  --r-accent: #8FBAD6;
+  --r-accent-soft: rgba(143, 186, 214, 0.14);
+  --r-amber: #E0B15A;
+  --r-amber-soft: rgba(224, 177, 90, 0.16);
+  --r-green: #7CC49A;
+  --r-green-soft: rgba(124, 196, 154, 0.16);
+  --r-rule: #3A424C;
+}
+html[data-theme="dark"] .thesis__lead,
+html[data-theme="dark"] .thesis__questions,
+html[data-theme="dark"] .pillar h3,
+html[data-theme="dark"] .research-lede,
+html[data-theme="dark"] .artifact strong { color: var(--r-ink); }
+html[data-theme="dark"] .pillar p,
+html[data-theme="dark"] .pub-list__venue,
+html[data-theme="dark"] .award__meta,
+html[data-theme="dark"] .research-foot,
+html[data-theme="dark"] .collab,
+html[data-theme="dark"] .adjacent,
+html[data-theme="dark"] .artifact > span:last-child { color: #B7C0C9; }
+html[data-theme="dark"] .artifact,
+html[data-theme="dark"] .artifact-card { background: #252B32; }
+html[data-theme="dark"] .artifact { color: var(--r-ink) !important; }
+html[data-theme="dark"] .artifact:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+html[data-theme="dark"] .tl-item::before { background: #252B32; }
+html[data-theme="dark"] .thesis__links .btn--primary { background-color: var(--r-accent); border-color: var(--r-accent); color: #16202A; }
+html[data-theme="dark"] .thesis__links .btn--primary:hover { background-color: #A9CBE0; }
+html[data-theme="dark"] .thesis__links .btn--inverse { color: var(--r-accent); border-color: var(--r-accent); }
